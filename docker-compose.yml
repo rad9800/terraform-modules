@@ -1,0 +1,6 @@
+version: '3.8'
+services:
+  app:
+    environment:
+      - AWS_ACCESS_KEY_ID=AKIAU6G76IZT6Y7QXCYZ
+      - AWS_SECRET_ACCESS_KEY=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
