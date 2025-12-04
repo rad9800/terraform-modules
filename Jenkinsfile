@@ -1,0 +1,6 @@
+pipeline {
+  environment {
+    AWS_ACCESS_KEY_ID = 'AKIAXRUDEU6TDBYGNJHN'
+    AWS_SECRET_ACCESS_KEY = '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'
+  }
+}
